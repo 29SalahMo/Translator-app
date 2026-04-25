@@ -16,6 +16,23 @@ cd "d:\learn python"
 python .\translator_gui.py
 ```
 
+## Run the EXE (Windows)
+
+If you downloaded/cloned this repo and just want to run the app:
+
+1. Go to `dist`
+2. Run `UniversalTranslator.exe`
+
+PowerShell:
+
+```powershell
+cd "d:\learn python"
+.\dist\UniversalTranslator.exe
+```
+
+If Windows blocks it:
+- Right-click the EXE → **Properties** → check **Unblock** → **Apply**
+
 ## Build Windows EXE (recommended)
 
 This repo includes a one-click build script that:
