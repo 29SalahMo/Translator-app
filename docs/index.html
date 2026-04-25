@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Universal Translator — Download</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="hero">
+        <h1>Universal Translator</h1>
+        <p class="subtitle">
+          A Python + Tkinter desktop translator with Arabic/RTL support.
+        </p>
+        <div class="cta">
+          <a class="btn primary" href="../../releases/latest" target="_blank" rel="noreferrer">
+            Download (Latest Release)
+          </a>
+          <a class="btn" href="../../" target="_blank" rel="noreferrer">View Source on GitHub</a>
+        </div>
+      </header>
+
+      <section class="card">
+        <h2>How to use (Windows)</h2>
+        <ol>
+          <li>Open <strong>Releases</strong> and download <strong>UniversalTranslator.exe</strong>.</li>
+          <li>Run the file. (If Windows shows a warning, click <strong>More info</strong> → <strong>Run anyway</strong>.)</li>
+          <li>Type text, choose languages, and click <strong>Translate</strong>.</li>
+        </ol>
+      </section>
+
+      <section class="card">
+        <h2>Build it yourself</h2>
+        <p>In PowerShell:</p>
+        <pre><code>python --version
+cd "d:\learn python"
+powershell -ExecutionPolicy Bypass -File .\build_exe.ps1</code></pre>
+        <p class="muted">Output: <code>dist\UniversalTranslator.exe</code></p>
+      </section>
+
+      <section class="card">
+        <h2>Troubleshooting</h2>
+        <ul>
+          <li><strong>No internet</strong>: translation requires internet connection.</li>
+          <li><strong>Windows blocked the file</strong>: right-click the EXE → Properties → Unblock → Apply.</li>
+        </ul>
+      </section>
+
+      <footer class="footer">
+        <span class="muted">Made with Python, Tkinter, and deep-translator.</span>
+      </footer>
+    </main>
+  </body>
+</html>
+
